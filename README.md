@@ -1,171 +1,219 @@
 <!-- Animated typing SVG -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Hi+there%2C+I'm+Tirth+Choksi!+👋;Computer+Engineering+Student;AI+%26+ML+Enthusiast;Full+Stack+Developer;Open+Source+Contributor" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=hey%2C+I'm+Tirth+Choksi+%F0%9F%91%8B;MSCS+%40+Stony+Brook+University;I+ship+things+that+actually+work;AI+%2B+Full+Stack+%3D+dangerous+combo;currently+building+something+cool..." alt="Typing SVG" />
 </p>
 
-<!-- Profile view counter -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Tirthchoksi22&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Tirthchoksi22&label=people+who+found+me&color=36BCF7&style=flat" alt="Profile views" />
+  &nbsp;
+  <img src="https://img.shields.io/github/followers/Tirthchoksi22?label=followers&style=flat&color=36BCF7" alt="Followers" />
 </p>
 
 <div align="center">
-  <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coding" width="400" height="200"/>
+  <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coding" width="380"/>
 </div>
 
 ---
 
-## 👋 About Me
-
-I'm a passionate **Computer Engineering student** at Gujarat Technological University, specializing in **software development**, **machine learning**, and **scalable systems**. Welcome to my GitHub profile! Here you'll find a showcase of my projects, skills, and contributions to the open-source community.
-
-- 🔭 I'm currently working on **AI-powered applications** and **full-stack development**
-- 🌱 I'm learning **Advanced Machine Learning** and **Cloud Architecture**
-- 👯 I'm looking to collaborate on **open source projects** and **innovative AI solutions**
-- 💬 Ask me about **React, Node.js, Python, AI/ML**
-- 📫 How to reach me: **[Your Email Here]**
-- ⚡ Fun fact: I love building **AI-driven solutions** that solve real-world problems!
-
----
-
-## 🤖 Generative AI & Machine Learning Expertise
-
-<div align="center">
-  <img src="https://media.giphy.com/media/l0HlTy9x8FZo0XO1i/giphy.gif" alt="AI" width="300" height="200"/>
-</div>
-
-As an **AI enthusiast** and **machine learning practitioner**, I'm deeply passionate about leveraging **Generative AI** to create innovative solutions that push the boundaries of what's possible. My work focuses on:
-
-### 🎯 **Core AI Interests**
-- **Natural Language Processing (NLP)** - Building intelligent text generation systems
-- **Computer Vision** - Developing image and video processing solutions
-- **Generative Models** - Creating content through AI-powered algorithms
-- **MLOps & AI Infrastructure** - Deploying scalable AI solutions
-- **Prompt Engineering** - Optimizing AI model interactions
-
-### 🚀 **Featured GenAI Project**
-
-#### 🔥 **[AI-Powered-Blog-Generation](https://github.com/Tirthchoksi22/AI-Powered-Blog-Generation)**
-![TypeScript](https://img.shields.io/badge/typescript-%23007acc.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![AI](https://img.shields.io/badge/AI-Powered-FF6B6B?style=for-the-badge&logo=openai&logoColor=white)
-![Blog](https://img.shields.io/badge/Blog-Generation-4ECDC4?style=for-the-badge&logo=markdown&logoColor=white)
-
-**An intelligent blog content generation platform powered by cutting-edge AI models**
-
-- 🧠 **Advanced NLP Integration** - Leverages state-of-the-art language models for content creation
-- 📝 **Smart Content Structuring** - Automatically organizes and formats blog posts
-- 🎨 **Customizable Writing Styles** - Adapts tone and style based on user preferences
-- 🔍 **SEO Optimization** - Built-in SEO suggestions and keyword integration
-- ⚡ **Real-time Generation** - Fast, efficient content creation pipeline
-
-### 🔬 **AI Research & Development Areas**
+## the tldr
 
 ```typescript
-const aiInterests = {
-  generativeModels: ['GPT', 'DALL-E', 'Stable Diffusion'],
-  applications: ['Content Creation', 'Code Generation', 'Data Analysis'],
-  frameworks: ['TensorFlow', 'PyTorch', 'Hugging Face', 'LangChain'],
-  cloudPlatforms: ['OpenAI API', 'Google AI', 'AWS SageMaker'],
-  futureGoals: ['Multimodal AI', 'AI Agents', 'Custom LLMs']
+const tirth = {
+  status:      "MSCS @ Stony Brook University 🗽",
+  location:    "New York City, NY",
+  prev:        "Computer Engineering @ GTU",
+  building:    ["AI-powered apps", "full-stack systems", "things that shouldn't exist yet"],
+  obsessedWith: ["GenAI", "LLMs", "shipping fast", "clean architecture"],
+  currentlyBreaking: "production at 2am (it's fine, I'll fix it)",
+  askMeAbout:  "React · Node.js · Python · LangChain · anything AI",
+  funFact:     "I treat every side project like it's a Series A startup"
 };
 ```
 
-### 🎯 **AI-Driven Solutions Pipeline**
-- **Research** → **Prototype** → **Develop** → **Deploy** → **Scale**
-- Focus on **practical applications** that solve real-world challenges
-- Emphasis on **ethical AI development** and **responsible innovation**
+> *grad student by day. builder by night. coffee-fueled commit machine always.*
 
 ---
 
-## 🚀 Recent Projects
+## 🧠 what I actually care about
 
-<div align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Code" width="400" height="200"/>
-</div>
+I don't just use AI — I build with it. My sweet spot is the intersection of **GenAI** and **real products** people actually use. Not just Jupyter notebooks collecting dust, but shipped, deployed, working things.
 
-### 🔥 **Featured Projects**
-
-- 🤖 **[AI-Powered-Blog-Generation](https://github.com/Tirthchoksi22/AI-Powered-Blog-Generation)** (TypeScript, 2025): Generate intelligent blog content using advanced AI models
-- 📄 **[Readme_Generator](https://github.com/Tirthchoksi22/Readme_Generator)** (TypeScript, 2025): Generate professional GitHub READMEs with AI assistance
-- 🎬 **[video-editor](https://github.com/Tirthchoksi22/video-editor)** (TypeScript, 2025): Web-based video editing and processing platform
-- 🎨 **[Discord_Colored_Text_Generation_Website](https://github.com/Tirthchoksi22/Discord_Colored_Text_Generation_Website)** (TypeScript, 2025): Create colored Discord messages using ANSI codes
-- 🎯 **[FocusTube-Chrome-Extension](https://github.com/Tirthchoksi22/FocusTube-Chrome-Extention)** (JavaScript, 2025): Productivity-focused YouTube browsing
-
-### 💰 **Blockchain & Finance**
-- 🪙 **[Coin-Frontend-Project](https://github.com/Tirthchoksi22/Coin-Frontend-Project)** and **[Coin-Backend-Project](https://github.com/Tirthchoksi22/Coin-Backend-Project)** (JavaScript, 2025): Full-stack cryptocurrency dashboard
-
-### 🧠 **Machine Learning Projects**
-- 🎬 **[Movie-recommendation-WebApp](https://github.com/Tirthchoksi22/Movie-recommendation-WebApp)** (Jupyter Notebook, 2024): ML-powered movie recommendation system
-- 🌸 **[Iris_Classification_Model](https://github.com/Tirthchoksi22/Iris_Classification_Model)** (Jupyter Notebook, 2024): Classic ML classification model
-- 🏰 **[hogwarts-sorting](https://github.com/Tirthchoksi22/hogwarts-sorting)** (Python, 2023): Fun AI-powered sorting simulation
-
-**[🔍 View All Repositories →](https://github.com/Tirthchoksi22?tab=repositories)**
+Currently deep in:
+- **LLM application development** — RAG pipelines, agents, prompt engineering that doesn't suck
+- **Full-stack engineering** — React/Next.js frontends backed by scalable Node.js APIs
+- **ML in production** — because a model that lives only in a notebook isn't a model, it's a science fair project
+- **Cloud-native architecture** — Docker, serverless, the works
 
 ---
 
-## 💻 Tech Stack & Tools
+## 🚀 things I've shipped
 
-<div align="center">
-  <img src="https://media.giphy.com/media/836HiJc7pgzy8iNXCn/giphy.gif" alt="Tech" width="300" height="200"/>
-</div>
+> *not a portfolio dump — these are projects I'm genuinely proud of*
 
-### 🚀 **Languages & Frameworks**
-![TypeScript](https://img.shields.io/badge/typescript-%23007acc.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
+<table>
+<tr>
+<td width="50%">
 
-### 🤖 **AI/ML & Data Science**
+### 🤖 [AI-Powered Blog Generation](https://github.com/Tirthchoksi22/AI-Powered-Blog-Generation)
+`TypeScript` `LLMs` `NLP`
+
+Built an end-to-end content generation platform that actually produces readable, SEO-aware blog posts. Real-time generation, customizable writing styles, keyword integration baked in. Not just a wrapper — a full pipeline.
+
+</td>
+<td width="50%">
+
+### 📄 [README Generator](https://github.com/Tirthchoksi22/Readme_Generator)
+`TypeScript` `AI` `Developer Tools`
+
+Because nobody should spend 3 hours writing a README. AI-assisted generation that produces professional GitHub docs in seconds. Ate my own dog food — this very profile used it.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🎬 [Video Editor (Web)](https://github.com/Tirthchoksi22/video-editor)
+`TypeScript` `WebAPIs` `Browser`
+
+Full browser-based video editing platform. No downloads, no installs — just open and edit. Pushed what the browser is actually capable of.
+
+</td>
+<td width="50%">
+
+### 🎯 [FocusTube Chrome Extension](https://github.com/Tirthchoksi22/FocusTube-Chrome-Extention)
+`JavaScript` `Chrome APIs`
+
+YouTube is a productivity black hole. Built a Chrome extension to fix that. Distraction-blocking for people who actually want to get things done.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🎬 [Movie Recommendation Engine](https://github.com/Tirthchoksi22/Movie-recommendation-WebApp)
+`Python` `ML` `Jupyter`
+
+Content-based filtering meets a clean web interface. Built the entire ML pipeline from scratch — preprocessing, similarity scoring, deployment. No scikit-learn black boxes — I know what's happening under the hood.
+
+</td>
+<td width="50%">
+
+### 🪙 [Crypto Dashboard (Full Stack)](https://github.com/Tirthchoksi22/Coin-Frontend-Project)
+`JavaScript` `REST APIs` `Full Stack`
+
+Separate frontend + backend architecture for a real-time cryptocurrency tracker. Clean separation of concerns, live data, production patterns.
+
+</td>
+</tr>
+</table>
+
+**[→ all repos here](https://github.com/Tirthchoksi22?tab=repositories)** — there's more where that came from
+
+---
+
+## 🤖 GenAI stack I actually use
+
+```python
+genai_stack = {
+    "LLMs":         ["GPT-4o", "Claude", "Gemini", "open-source LLMs via Ollama"],
+    "frameworks":   ["LangChain", "LlamaIndex", "Hugging Face Transformers"],
+    "techniques":   ["RAG", "fine-tuning", "prompt engineering", "AI agents"],
+    "ml_libs":      ["TensorFlow", "PyTorch", "scikit-learn", "pandas", "numpy"],
+    "deployment":   ["OpenAI API", "AWS SageMaker", "Vercel AI SDK"],
+    "next_up":      ["multimodal pipelines", "custom LLM fine-tuning", "AI agent orchestration"]
+}
+```
+
+I'm not chasing hype — I'm building systems that are actually useful, reliable, and maintainable. There's a difference.
+
+---
+
+## 💻 full tech stack
+
+### languages + frameworks
+![TypeScript](https://img.shields.io/badge/TypeScript-%23007acc.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+
+### AI / ML
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=for-the-badge&logo=Jupyter&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
-### 🛠️ **Development & DevOps**
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+### infra + tooling
+![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 by the numbers
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Tirthchoksi22&show_icons=true&theme=radical" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Tirthchoksi22&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=36BCF7&icon_color=36BCF7" alt="GitHub Stats" />
   <br/><br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tirthchoksi22&theme=radical" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tirthchoksi22&theme=tokyonight&hide_border=true&background=0d1117&ring=36BCF7&fire=36BCF7&currStreakLabel=36BCF7" alt="GitHub Streak" />
   <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tirthchoksi22&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tirthchoksi22&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=36BCF7" alt="Top Languages" />
 </div>
 
 ---
 
-## 🌐 Connect With Me
+## 🎓 education
+
+| | |
+|---|---|
+| 🗽 **Stony Brook University** | M.S. Computer Science — *2026 → 2028* |
+| 🇮🇳 **Gujarat Technological University** | B.E. Computer Engineering — *2022 → 2026* |
+
+---
+
+## 📍 currently
+
+- 📚 deep in MSCS coursework at Stony Brook — algorithms, systems, the whole deal
+- 🔨 building side projects that mix GenAI with practical use cases
+- 🌐 getting settled in NYC and loving every chaotic second of it
+- 🤝 always down to collaborate on something ambitious
+
+---
+
+## 🌐 find me
 
 <div align="center">
   <a href="https://linkedin.com/in/tirthchoksi22">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
+  &nbsp;
   <a href="https://twitter.com/Tirth_dev22">
     <img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white" alt="Twitter"/>
   </a>
+  &nbsp;
   <a href="mailto:tirthchoksi2204@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
-  <a href="https://portfolio-eight-orcin-54.vercel.app/">
+  &nbsp;
+  <a href="https://tirth-choksi.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139" alt="Portfolio"/>
   </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="50">
+  <br/>
+  <em>if you're reading this far — let's just talk. my DMs are open. 🤙</em>
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> 😊</em>
+  <sub>⭐ <a href="https://github.com/Tirthchoksi22">Tirthchoksi22</a> — <i>building the future with AI, one commit at a time.</i> 🚀</sub>
 </div>
-
----
-
-⭐️ **From [Tirthchoksi22](https://github.com/Tirthchoksi22)** - *Building the future with AI, one commit at a time!* 🚀
